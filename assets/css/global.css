@@ -1,0 +1,12 @@
+html { scroll-behavior: smooth; scroll-padding-top: 125px; }
+[id] { scroll-margin-top: 125px; }
+img { max-width: 100%; }
+input, select, textarea { min-width: 0; max-width: 100%; }
+[aria-current="page"], [aria-current="location"] { font-weight: 700; text-decoration: underline; text-underline-offset: 6px; }
+.demo-notice { font: 500 13px/1.6 'Be Vietnam Pro', sans-serif; color: #174c40; background: #eaf5f1; border: 1px solid #bdd8ce; border-radius: 12px; padding: 12px 16px; }
+.booking-error { color: #a72b32; font-size: 14px; }
+#info-modal > div { max-height: calc(100dvh - 32px); overflow-y: auto; }
+@media (min-width:1024px) and (max-width:1279px) { header nav { gap: 8px !important; } header nav > div { gap: 12px !important; } header nav a { font-size: 12px !important; } }
+@media (max-width:767px) { body { padding-bottom: 95px; } }
+@media (max-width:639px) { body [class~="-inset-6"] { inset: -1rem; } }
+@media (prefers-reduced-motion:reduce) { html { scroll-behavior:auto; } *, *::before, *::after { animation-duration: .01ms !important; transition-duration: .01ms !important; } }

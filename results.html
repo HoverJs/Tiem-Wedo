@@ -1,0 +1,960 @@
+<!DOCTYPE html><html lang="vi" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kết quả Điều trị — WeDO Skin Clinic | TP.HCM</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'champagne-gold': '#A58350',
+        'gold-text': '#77592A',
+        'glass-mint': '#D7F0E8',
+        'jade-soft': '#E9F6F2',
+        'light-primary': '#063C3D',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#D7F0E8',
+        'light-on-primary-container': '#063C3D',
+        'light-secondary': '#347C71',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#E9F6F2',
+        'light-on-secondary-container': '#173B38',
+        'light-surface': '#F8FCFA',
+        'light-surface-container-low': '#F2FFFC',
+        'light-surface-container': '#EAF5F1',
+        'light-surface-container-high': '#DCECE6',
+        'light-on-surface': '#173B38',
+        'light-on-surface-variant': '#647875',
+        'light-outline': '#647875',
+        'light-outline-variant': '#C4EAE5',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-success': '#1D695F',
+        'light-on-success': '#FFFFFF',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '16px',
+        'md': '20px',
+        'lg': '24px',
+        'xl': '32px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Cormorant Garamond"', 'sans-serif'],
+        'headline': ['"Cormorant Garamond"', 'sans-serif'],
+        'title': ['"Be Vietnam Pro"', 'sans-serif'],
+        'body': ['"Be Vietnam Pro"', 'sans-serif'],
+        'label': ['"Be Vietnam Pro"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['64px', { lineHeight: '70px', letterSpacing: '-0.75px', fontWeight: '600' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'display-md': ['48px', { lineHeight: '54px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '32px', letterSpacing: '-0.15px', fontWeight: '600' }],
+        'headline-md': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-sm': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '500' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.5px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '200ms',
+        'surface-enter': '320ms',
+        'surface-exit': '180ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-enter': 'cubic-bezier(0.16, 1, 0.3, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&amp;family=Be+Vietnam+Pro:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    .liquid-glass {
+      background: rgba(248, 252, 250, 0.72);
+      backdrop-filter: blur(22px) saturate(165%);
+      -webkit-backdrop-filter: blur(22px) saturate(165%);
+      box-shadow: 0 12px 40px -12px rgba(6, 60, 61, 0.10), inset 0 1px 0 0 rgba(255, 255, 255, 0.85);
+    }
+    .liquid-glass-strong {
+      background: rgba(248, 252, 250, 0.90);
+      backdrop-filter: blur(26px) saturate(170%);
+      -webkit-backdrop-filter: blur(26px) saturate(170%);
+      box-shadow: 0 20px 50px -16px rgba(6, 60, 61, 0.14), inset 0 1px 0 0 rgba(255, 255, 255, 0.92);
+    }
+    .liquid-glass-dark {
+      background: rgba(248, 252, 250, 0.94);
+      backdrop-filter: blur(24px) saturate(160%);
+      -webkit-backdrop-filter: blur(24px) saturate(160%);
+      box-shadow: 0 24px 60px -12px rgba(0, 24, 24, 0.35), inset 0 1px 0 0 rgba(255, 255, 255, 0.9);
+    }
+    .no-scrollbar::-webkit-scrollbar { display: none; }
+    .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+  </style>
+<link rel="stylesheet" href="/assets/css/global.css">
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased selection:bg-glass-mint selection:text-light-primary pb-24 md:pb-0 min-h-[1024px]" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+  <!-- Ambient Mesh Gradient Background -->
+  <div class="fixed inset-0 pointer-events-none overflow-hidden -z-10" aria-hidden="true">
+    <div class="absolute -top-40 -right-32 w-[620px] h-[620px] rounded-full bg-glass-mint/60 blur-3xl"></div>
+    <div class="absolute top-[38%] -left-48 w-[540px] h-[540px] rounded-full bg-jade-soft/70 blur-3xl"></div>
+    <div class="absolute bottom-20 right-1/4 w-[480px] h-[480px] rounded-full bg-glass-mint/40 blur-3xl"></div>
+  </div>
+
+  <!-- SECTION 01: Floating Glass Navigation (Shell Parity) -->
+  <header class="sticky top-4 z-40 px-4 sm:px-6 lg:px-8 max-w-[1280px] mx-auto">
+    <nav aria-label="Primary Navigation" class="liquid-glass rounded-full border border-light-outline-variant/80 px-4 lg:px-6 py-2.5 flex items-center justify-between gap-4">
+      <a href="/index.html#hero" class="flex items-center shrink-0 focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary rounded-full px-1 py-0.5">
+        <img src="/assets/images/original-7f000c5eee2d8d5e.png" alt="WeDO by Dr.Meddi — Skin Clinic" class="h-9 sm:h-10 w-auto object-contain">
+      </a>
+
+      <div class="hidden lg:flex items-center gap-6">
+        <a href="/index.html#hero" class="font-label text-label-lg text-light-on-surface hover:text-light-secondary transition-colors duration-state-change">Trang chủ</a>
+        <a href="/index.html#services" class="font-label text-label-lg text-light-on-surface hover:text-light-secondary transition-colors duration-state-change">Liệu trình</a>
+        <a href="/index.html#doctors" class="font-label text-label-lg text-light-on-surface hover:text-light-secondary transition-colors duration-state-change">Đội ngũ bác sĩ</a>
+        <a href="/results.html" class="font-label text-label-lg text-light-primary font-semibold transition-colors duration-state-change">Kết quả điều trị</a>
+        <a href="/index.html#locations" class="font-label text-label-lg text-light-on-surface hover:text-light-secondary transition-colors duration-state-change">Về WeDO</a>
+      <a href="/pricing.html" class="font-label text-label-lg text-light-on-surface hover:text-light-secondary transition-colors">Bảng giá</a><a href="/index.html#faq" class="font-label text-label-lg text-light-on-surface hover:text-light-secondary transition-colors">FAQ</a></div>
+
+      <div class="flex items-center gap-2.5 shrink-0">
+        <a href="/results.html#booking-results" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="hidden sm:inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-full bg-light-primary text-light-on-primary font-label text-label-lg shadow-sm hover:bg-light-secondary transition-colors duration-state-change">
+          <span data-design-text-token="label-lg">Đặt lịch tư vấn</span>
+        </a>
+
+        <button type="button" id="mobile-menu-btn" onclick="toggleMobileMenu()" aria-label="Mở menu điều hướng" aria-expanded="false" class="lg:hidden inline-flex items-center justify-center w-10 h-10 rounded-full bg-light-surface-container-low border border-light-outline-variant text-light-on-surface">
+          <span class="material-symbols-outlined" aria-hidden="true">menu</span>
+        </button>
+      </div>
+    </nav>
+
+    <div id="mobile-menu" class="hidden lg:hidden mt-2 liquid-glass-strong rounded-lg border border-light-outline-variant p-4 flex flex-col gap-3">
+      <a href="/index.html#hero" onclick="toggleMobileMenu()" class="font-label text-label-lg text-light-on-surface py-1.5">Trang chủ</a>
+      <a href="/index.html#services" onclick="toggleMobileMenu()" class="font-label text-label-lg text-light-on-surface py-1.5">Liệu trình</a>
+      <a href="/index.html#doctors" onclick="toggleMobileMenu()" class="font-label text-label-lg text-light-on-surface py-1.5">Đội ngũ bác sĩ</a>
+      <a href="/results.html" onclick="toggleMobileMenu()" class="font-label text-label-lg text-light-primary font-semibold py-1.5">Kết quả điều trị</a>
+      <a href="/index.html#locations" onclick="toggleMobileMenu()" class="font-label text-label-lg text-light-on-surface py-1.5">Về WeDO</a>
+      <a href="/results.html#booking-results" onclick="toggleMobileMenu()" class="inline-flex items-center justify-center px-5 py-2.5 rounded-full bg-light-primary text-light-on-primary font-label text-label-lg mt-1">Đặt lịch tư vấn</a>
+    <a href="/pricing.html" class="font-label text-label-lg text-light-on-surface py-1.5">Bảng giá</a><a href="/index.html#faq" class="font-label text-label-lg text-light-on-surface py-1.5">FAQ</a></div>
+  </header>
+
+  <main>
+    <!-- SECTION 02: Results Hero & Clinical Trust Metrics -->
+    <section id="results-hero" class="pt-10 pb-8 px-4 sm:px-6 lg:px-8 max-w-[1280px] mx-auto">
+<p id="user-image-disclosure" class="demo-notice mb-6">Ảnh trước/sau trong bản demo là ảnh minh họa do người dùng cung cấp, không dùng để xác nhận kết quả điều trị của các ca lâm sàng được mô tả.</p>
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-end">
+        <div class="lg:col-span-7 flex flex-col gap-4">
+          <span class="font-label text-label-md text-gold-text uppercase tracking-widest">
+            KẾT QUẢ LÂM SÀNG THỰC TẾ • HÌNH ẢNH CHUẨN Y KHOA
+          </span>
+          <h1 class="font-display text-display-lg-mobile md:text-display-lg text-light-primary text-balance leading-tight">
+            Hiệu quả điều trị được chứng minh bằng thực tế
+          </h1>
+          <p class="font-body text-body-lg text-light-on-surface max-w-prose text-pretty">
+            Mỗi ca điều trị tại WeDO Skin Clinic được lưu trữ và theo dõi qua hình ảnh chuẩn y khoa trước – sau, đánh giá trực tiếp bởi đội ngũ Bác sĩ CKI–CKII Da liễu.
+          </p>
+        </div>
+
+        <div class="lg:col-span-5 grid grid-cols-3 gap-3">
+          <div class="liquid-glass rounded-lg border border-light-outline-variant p-4 flex flex-col gap-1">
+            <span class="font-display text-headline-lg-mobile md:text-headline-lg text-light-primary tabular-nums">4.9★</span>
+            <span class="font-label text-label-md text-light-on-surface">676+ Đánh giá Google</span>
+          </div>
+          <div class="liquid-glass rounded-lg border border-light-outline-variant p-4 flex flex-col gap-1">
+            <span class="font-display text-headline-lg-mobile md:text-headline-lg text-light-primary tabular-nums">100%</span>
+            <span class="font-label text-label-md text-light-on-surface">Bác sĩ CK Da liễu</span>
+          </div>
+          <div class="liquid-glass rounded-lg border border-light-outline-variant p-4 flex flex-col gap-1">
+            <span class="font-display text-headline-lg-mobile md:text-headline-lg text-light-primary tabular-nums">1:1</span>
+            <span class="font-label text-label-md text-light-on-surface">Theo dõi sau liệu trình</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 03: Featured Interactive Before/After Case Comparison -->
+    <section class="py-8 px-4 sm:px-6 lg:px-8 max-w-[1280px] mx-auto">
+      <div class="liquid-glass-strong rounded-xl border border-light-outline-variant p-6 sm:p-8 lg:p-10">
+        <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 mb-6">
+          <div class="flex flex-col gap-1">
+            <span class="font-label text-label-md text-light-secondary uppercase tracking-widest">CA LÂM SÀNG TIÊU BIỂU</span>
+            <h2 class="font-display text-headline-lg-mobile md:text-headline-lg text-light-primary">So sánh Trước &amp; Sau điều trị</h2>
+          </div>
+
+          <!-- Featured Case Switcher -->
+          <div role="tablist" aria-label="Chọn ca lâm sàng tiêu biểu" class="flex flex-wrap items-center gap-2">
+            <button type="button" role="tab" aria-selected="true" data-featured="case1" onclick="selectFeaturedCase(&#39;case1&#39;)" class="feat-tab px-4 py-2 rounded-full bg-light-primary text-light-on-primary font-label text-label-md transition-colors">
+              Ca 01: Trẻ hóa &amp; Xóa nhăn
+            </button>
+            <button type="button" role="tab" aria-selected="false" data-featured="case2" onclick="selectFeaturedCase(&#39;case2&#39;)" class="feat-tab px-4 py-2 rounded-full liquid-glass border border-light-outline-variant text-light-on-surface font-label text-label-md hover:bg-light-primary-container/60 transition-colors">
+              Ca 02: Cấp ẩm &amp; Căng bóng
+            </button>
+            <button type="button" role="tab" aria-selected="false" data-featured="case3" onclick="selectFeaturedCase(&#39;case3&#39;)" class="feat-tab px-4 py-2 rounded-full liquid-glass border border-light-outline-variant text-light-on-surface font-label text-label-md hover:bg-light-primary-container/60 transition-colors">
+              Ca 03: Sẹo mụn &amp; Phục hồi
+            </button>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+          <!-- Left: Interactive Before/After Slider -->
+          <div class="lg:col-span-6">
+            <div class="relative rounded-xl overflow-hidden border border-light-outline-variant aspect-[4/3] bg-light-surface-container select-none shadow-md">
+              <img id="feat-after-img" src="/assets/images/10.jpg" alt="Hình ảnh sau điều trị tại WeDO Skin Clinic (Ảnh minh họa)" class="w-full h-full object-cover">
+              <div id="feat-before-layer" class="absolute inset-0 overflow-hidden" style="clip-path: inset(0 50% 0 0);">
+                <img id="feat-before-img" src="/assets/images/9.jpg" alt="Hình ảnh trước điều trị tại WeDO Skin Clinic (Ảnh minh họa)" class="w-full h-full object-cover">
+              </div>
+
+              <!-- Labels -->
+              <span class="absolute top-4 left-4 px-3 py-1 rounded-full bg-light-surface/90 border border-light-outline-variant font-label text-label-md text-light-primary shadow-sm">Trước</span>
+              <span class="absolute top-4 right-4 px-3 py-1 rounded-full bg-light-primary/90 text-light-on-primary font-label text-label-md shadow-sm">Sau điều trị</span>
+
+              <!-- Divider Handle -->
+              <div id="feat-divider" class="absolute inset-y-0 w-0.5 bg-light-surface shadow-lg pointer-events-none" style="left: 50%;">
+                <div class="absolute top-1/2 -translate-y-1/2 -translate-x-1/2 w-10 h-10 rounded-full bg-light-surface border-2 border-light-primary text-light-primary flex items-center justify-center shadow-md">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">compare_arrows</span>
+                </div>
+              </div>
+
+              <input type="range" id="feat-slider" min="5" max="95" value="50" oninput="updateFeatSlider(this.value)" aria-label="Kéo để so sánh trước và sau điều trị" class="absolute inset-0 w-full h-full opacity-0 cursor-ew-resize z-20">
+            </div>
+            <p class="font-label text-label-md text-light-on-surface-variant mt-2.5 text-center">
+              Kéo thanh trượt sang trái hoặc phải để quan sát sự thay đổi bề mặt da
+            </p>
+          </div>
+
+          <!-- Right: Clinical Case Breakdown -->
+          <div class="lg:col-span-6 flex flex-col gap-5">
+            <div class="flex flex-wrap items-center gap-2">
+              <span id="feat-badge" class="px-3 py-1 rounded-full bg-light-primary/10 text-light-primary font-label text-label-md font-medium">
+                Botox + Skin Booster
+              </span>
+              <span id="feat-timeline" class="px-3 py-1 rounded-full bg-light-surface-container border border-light-outline-variant text-light-on-surface font-label text-label-md tabular-nums">
+                Kết quả sau 14 ngày
+              </span>
+            </div>
+
+            <div class="flex flex-col gap-2">
+              <h3 id="feat-title" class="font-display text-headline-lg-mobile md:text-headline-lg text-light-primary">
+                Làm dịu nếp nhăn động &amp; Căng mịn bề mặt da
+              </h3>
+              <p id="feat-summary" class="font-body text-body-md text-light-on-surface text-pretty">
+                Khách hàng nữ 34 tuổi gặp tình trạng nếp nhăn vùng trán, đuôi mắt khi biểu cảm kèm nền da khô thiếu ẩm. Sau 1 buổi kết hợp Botox vi điểm và cấp ẩm trung bì, vùng trán thư thái tự nhiên mà vẫn giữ trọn biểu cảm.
+              </p>
+            </div>
+
+            <div class="grid grid-cols-2 gap-3.5">
+              <div class="rounded-lg bg-light-surface/85 border border-light-outline-variant p-3.5 flex flex-col gap-1">
+                <span class="font-label text-label-md text-light-secondary uppercase tracking-wider">PHÁC ĐỒ ÁP DỤNG</span>
+                <span id="feat-protocol" class="font-title text-title-md text-light-primary">1 buổi Botox + HA vi điểm</span>
+              </div>
+              <div class="rounded-lg bg-light-surface/85 border border-light-outline-variant p-3.5 flex flex-col gap-1">
+                <span class="font-label text-label-md text-light-secondary uppercase tracking-wider">THỜI GIAN PHỤC HỒI</span>
+                <span id="feat-recovery" class="font-title text-title-md text-light-primary">Không cần nghỉ dưỡng</span>
+              </div>
+            </div>
+
+            <!-- Doctor in Charge -->
+            <div class="rounded-lg bg-light-surface/85 border border-light-outline-variant p-4 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+              <div class="flex items-center gap-3 min-w-0">
+                <img id="feat-doc-img" src="https://lh3.googleusercontent.com/aida/ALJJyrCBQZNs1heDhbCRbk-9ZgDa0KtdJ_ihB6RfCuxoCf5QaBwKN7-fHKAm4KAgybN7LlerYUAtRru0_f_y-EXzkrmhP1iGw2kbLMNpouC_wJA-IFWLpZ-2txCvl3MKaNFuvUjBpLwzSqY0-CVC7wgSrjLCdfb5YuP8ZJAhpVN1hLW4TpqLab0iDaJT4luGzP6n1pfxwJxTdbEc8LtuHjBYacClJq2fyr51wYbxwkIlO11beWs" alt="Bác sĩ phụ trách" class="w-12 h-12 rounded-full object-cover border border-light-outline-variant shrink-0">
+                <div class="flex flex-col min-w-0">
+                  <span class="font-label text-label-md text-light-secondary">Bác sĩ trực tiếp thực hiện</span>
+                  <span id="feat-doc-name" class="font-title text-title-md text-light-primary">BS. CKI Quỳnh Trang</span>
+                </div>
+              </div>
+              <a href="/treatments/botox.html" class="inline-flex items-center justify-center gap-1.5 px-4 py-2 rounded-full bg-light-primary text-light-on-primary font-label text-label-md hover:bg-light-secondary transition-colors shrink-0 self-start sm:self-auto">
+                <span>Xem liệu trình</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 04: Clinical Case Gallery with Category Filter -->
+    <section class="py-10 px-4 sm:px-6 lg:px-8 max-w-[1280px] mx-auto">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-6">
+        <div class="flex flex-col gap-1.5">
+          <span class="font-label text-label-md text-light-secondary uppercase tracking-widest">THƯ VIỆN CA ĐIỀU TRỊ</span>
+          <h2 class="font-display text-display-md-mobile md:text-display-md text-light-primary text-balance">
+            Hồ sơ kết quả theo từng liệu trình
+          </h2>
+        </div>
+
+        <!-- Category Filter Pills -->
+        <div role="group" aria-label="Lọc theo liệu trình" class="flex items-center gap-2 overflow-x-auto no-scrollbar pb-1">
+          <button type="button" data-filter="all" onclick="filterCases(&#39;all&#39;, this)" class="case-filter px-4 py-2 rounded-full bg-light-primary text-light-on-primary font-label text-label-md shrink-0 transition-colors">
+            Tất cả (6)
+          </button>
+          <button type="button" data-filter="botox" onclick="filterCases(&#39;botox&#39;, this)" class="case-filter px-4 py-2 rounded-full liquid-glass border border-light-outline-variant text-light-on-surface font-label text-label-md hover:bg-light-primary-container/60 shrink-0 transition-colors">
+            Botox
+          </button>
+          <button type="button" data-filter="filler" onclick="filterCases(&#39;filler&#39;, this)" class="case-filter px-4 py-2 rounded-full liquid-glass border border-light-outline-variant text-light-on-surface font-label text-label-md hover:bg-light-primary-container/60 shrink-0 transition-colors">
+            Filler HA
+          </button>
+          <button type="button" data-filter="booster" onclick="filterCases(&#39;booster&#39;, this)" class="case-filter px-4 py-2 rounded-full liquid-glass border border-light-outline-variant text-light-on-surface font-label text-label-md hover:bg-light-primary-container/60 shrink-0 transition-colors">
+            Skin Booster &amp; Meso
+          </button>
+          <button type="button" data-filter="regen" onclick="filterCases(&#39;regen&#39;, this)" class="case-filter px-4 py-2 rounded-full liquid-glass border border-light-outline-variant text-light-on-surface font-label text-label-md hover:bg-light-primary-container/60 shrink-0 transition-colors">
+            Sẹo &amp; Tái tạo
+          </button>
+        </div>
+      </div>
+
+      <div id="cases-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 items-stretch">
+        <!-- Case Card 1 -->
+        <article data-category="botox" class="case-card liquid-glass rounded-xl border border-light-outline-variant overflow-hidden flex flex-col justify-between h-full">
+          <div>
+            <div class="relative aspect-[16/10] bg-light-surface-container overflow-hidden">
+              <img src="/assets/images/2.jpg" alt="Kết quả điều trị Botox xóa nhăn và thon gọn hàm" class="w-full h-full object-cover">
+              <span class="absolute top-3 left-3 px-3 py-1 rounded-full bg-light-surface/90 border border-light-outline-variant font-label text-label-md text-light-primary">Botox</span>
+              <span class="absolute top-3 right-3 px-3 py-1 rounded-full bg-light-primary/90 text-light-on-primary font-label text-label-md tabular-nums">Sau 14 ngày</span>
+            </div>
+            <div class="p-6 flex flex-col gap-2.5">
+              <h3 class="font-title text-title-lg text-light-primary">Xóa nhăn trán &amp; Thon gọn góc hàm</h3>
+              <p class="font-body text-body-md text-light-on-surface-variant">
+                Cơ cắn phì đại được thư giãn cân đối, đường viền hàm thanh thoát hơn mà vẫn giữ nụ cười tự nhiên.
+              </p>
+            </div>
+          </div>
+          <div class="px-6 pb-6 pt-3 border-t border-light-outline-variant/60 flex items-center justify-between gap-2">
+            <span class="font-label text-label-md text-light-secondary">BS. CKI Quỳnh Trang</span>
+            <a href="/treatments/botox.html" class="font-label text-label-md text-light-primary hover:text-light-secondary inline-flex items-center gap-1">
+              <span>Chi tiết</span>
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+            </a>
+          </div>
+        </article>
+
+        <!-- Case Card 2 -->
+        <article data-category="filler" class="case-card liquid-glass rounded-xl border border-light-outline-variant overflow-hidden flex flex-col justify-between h-full">
+          <div>
+            <div class="relative aspect-[16/10] bg-light-surface-container overflow-hidden">
+              <img src="/assets/images/5.jpg" alt="Kết quả cân chỉnh rãnh cười và má hóp bằng Filler HA" class="w-full h-full object-cover">
+              <span class="absolute top-3 left-3 px-3 py-1 rounded-full bg-light-surface/90 border border-light-outline-variant font-label text-label-md text-light-primary">Filler HA</span>
+              <span class="absolute top-3 right-3 px-3 py-1 rounded-full bg-light-primary/90 text-light-on-primary font-label text-label-md tabular-nums">Sau 1 buổi</span>
+            </div>
+            <div class="p-6 flex flex-col gap-2.5">
+              <h3 class="font-title text-title-lg text-light-primary">Làm đầy rãnh cười &amp; Má hóp</h3>
+              <p class="font-body text-body-md text-light-on-surface-variant">
+                Bù đắp 2cc Hyaluronic Acid bằng kỹ thuật cannula đầu tù, gương mặt tươi tắn và trẻ trung ngay sau thực hiện.
+              </p>
+            </div>
+          </div>
+          <div class="px-6 pb-6 pt-3 border-t border-light-outline-variant/60 flex items-center justify-between gap-2">
+            <span class="font-label text-label-md text-light-secondary">BS. CKI Thanh Minh</span>
+            <a href="/treatments/filler.html" class="font-label text-label-md text-light-primary hover:text-light-secondary inline-flex items-center gap-1">
+              <span>Chi tiết</span>
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+            </a>
+          </div>
+        </article>
+
+        <!-- Case Card 3 -->
+        <article data-category="booster" class="case-card liquid-glass rounded-xl border border-light-outline-variant overflow-hidden flex flex-col justify-between h-full">
+          <div>
+            <div class="relative aspect-[16/10] bg-light-surface-container overflow-hidden">
+              <img src="/assets/images/6.jpg" alt="Kết quả cấp ẩm đa tầng Skin Booster" class="w-full h-full object-cover">
+              <span class="absolute top-3 left-3 px-3 py-1 rounded-full bg-light-surface/90 border border-light-outline-variant font-label text-label-md text-light-primary">Skin Booster</span>
+              <span class="absolute top-3 right-3 px-3 py-1 rounded-full bg-light-primary/90 text-light-on-primary font-label text-label-md tabular-nums">Sau 3 tuần</span>
+            </div>
+            <div class="p-6 flex flex-col gap-2.5">
+              <h3 class="font-title text-title-lg text-light-primary">Phục hồi da khô &amp; Căng bóng</h3>
+              <p class="font-body text-body-md text-light-on-surface-variant">
+                Nền da mất nước kéo dài được bổ sung HA vi điểm, cải thiện rõ rệt độ mịn bề mặt và nếp nhăn li ti.
+              </p>
+            </div>
+          </div>
+          <div class="px-6 pb-6 pt-3 border-t border-light-outline-variant/60 flex items-center justify-between gap-2">
+            <span class="font-label text-label-md text-light-secondary">BS. CKII Anh Thư</span>
+            <a href="/treatments/skin-booster.html" class="font-label text-label-md text-light-primary hover:text-light-secondary inline-flex items-center gap-1">
+              <span>Chi tiết</span>
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+            </a>
+          </div>
+        </article>
+
+        <!-- Case Card 4 -->
+        <article data-category="booster" class="case-card liquid-glass rounded-xl border border-light-outline-variant overflow-hidden flex flex-col justify-between h-full">
+          <div>
+            <div class="relative aspect-[16/10] bg-light-surface-container overflow-hidden">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrD4rjl-NeWDzOErp1f9yukxai1r34uD9BdJQ6rHIrpYAqOrxMOQ7z6Lb8jqrJMC6IxfZZAMH6ToNf62bXFUEb-qXvFP954UqSzNRaFiLNx3OmeEKCda1USUW8kiG2UtIq5LlvJWWGaPpmaNiLizxH48GddDfGmIZyrtiBK5ZsjdXNxVf1-UOmLTQy7CPWH0BKojB1NO62C3IhkWIcWF_8J5iH6nuVLlY7VXMPpZZ8Nv7BAszBYNXA" alt="Kết quả tiêm Mesotherapy BAP 5 điểm" class="w-full h-full object-cover">
+              <span class="absolute top-3 left-3 px-3 py-1 rounded-full bg-light-surface/90 border border-light-outline-variant font-label text-label-md text-light-primary">Meso / BAP</span>
+              <span class="absolute top-3 right-3 px-3 py-1 rounded-full bg-light-primary/90 text-light-on-primary font-label text-label-md tabular-nums">Sau 2 buổi</span>
+            </div>
+            <div class="p-6 flex flex-col gap-2.5">
+              <h3 class="font-title text-title-lg text-light-primary">Thu nhỏ lỗ chân lông &amp; Đều màu</h3>
+              <p class="font-body text-body-md text-light-on-surface-variant">
+                Kỹ thuật BAP 5 điểm giúp da sáng khỏe, se khít lỗ chân lông vùng má mà hầu như không sưng bầm.
+              </p>
+            </div>
+          </div>
+          <div class="px-6 pb-6 pt-3 border-t border-light-outline-variant/60 flex items-center justify-between gap-2">
+            <span class="font-label text-label-md text-light-secondary">BS. CKI Huyền Trang</span>
+            <a href="/treatments/mesotherapy.html" class="font-label text-label-md text-light-primary hover:text-light-secondary inline-flex items-center gap-1">
+              <span>Chi tiết</span>
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+            </a>
+          </div>
+        </article>
+
+        <!-- Case Card 5 -->
+        <article data-category="regen" class="case-card liquid-glass rounded-xl border border-light-outline-variant overflow-hidden flex flex-col justify-between h-full">
+          <div>
+            <div class="relative aspect-[16/10] bg-light-surface-container overflow-hidden">
+              <img src="/assets/images/8.jpg" alt="Kết quả nâng đỡ cấu trúc da với Biostimulation" class="w-full h-full object-cover">
+              <span class="absolute top-3 left-3 px-3 py-1 rounded-full bg-light-surface/90 border border-light-outline-variant font-label text-label-md text-light-primary">Biostimulation</span>
+              <span class="absolute top-3 right-3 px-3 py-1 rounded-full bg-light-primary/90 text-light-on-primary font-label text-label-md tabular-nums">Sau 6 tuần</span>
+            </div>
+            <div class="p-6 flex flex-col gap-2.5">
+              <h3 class="font-title text-title-lg text-light-primary">Tăng sinh Collagen &amp; Săn chắc da</h3>
+              <p class="font-body text-body-md text-light-on-surface-variant">
+                Cải thiện tình trạng da chùng nhão vùng má dưới, phục hồi độ đàn hồi tự nhiên theo cơ chế nội sinh.
+              </p>
+            </div>
+          </div>
+          <div class="px-6 pb-6 pt-3 border-t border-light-outline-variant/60 flex items-center justify-between gap-2">
+            <span class="font-label text-label-md text-light-secondary">BS. CKII Anh Thư</span>
+            <a href="/treatments/biostimulation.html" class="font-label text-label-md text-light-primary hover:text-light-secondary inline-flex items-center gap-1">
+              <span>Chi tiết</span>
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+            </a>
+          </div>
+        </article>
+
+        <!-- Case Card 6 -->
+        <article data-category="regen" class="case-card liquid-glass rounded-xl border border-light-outline-variant overflow-hidden flex flex-col justify-between h-full">
+          <div>
+            <div class="relative aspect-[16/10] bg-light-surface-container overflow-hidden">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDOWN6Rr7VmQSmEXM47IQO4UcV8CddQVCUbzgqYd2turKiXomfzlwfpcxdcOoeYaCcuziQdCT1g0J2KU4LP65eOd-32Mn-IwYLPXeRYgwujLszcFDtNbIk2l09cxTZxNPUbVYWezeeHQiBfDe6rsYoCepWye2BVS47y4PqEYg4aomBNcRdTkfKLbt92sZzVkFA5ey0J4PwpftNDG3Ppx6xAz-sbLlsN7WQuBHH_ZRQhk1gr__wh" alt="Kết quả điều trị sẹo rỗ bằng PRP + PRF Premium" class="w-full h-full object-cover">
+              <span class="absolute top-3 left-3 px-3 py-1 rounded-full bg-light-surface/90 border border-light-outline-variant font-label text-label-md text-light-primary">PRP + PRF</span>
+              <span class="absolute top-3 right-3 px-3 py-1 rounded-full bg-light-primary/90 text-light-on-primary font-label text-label-md tabular-nums">Sau 3 buổi</span>
+            </div>
+            <div class="p-6 flex flex-col gap-2.5">
+              <h3 class="font-title text-title-lg text-light-primary">Làm đầy sẹo mụn &amp; Da nhạy cảm</h3>
+              <p class="font-body text-body-md text-light-on-surface-variant">
+                Yếu tố tăng trưởng tự thân thúc đẩy làm đầy đáy sẹo lõm và phục hồi hàng rào bảo vệ da khỏe mạnh.
+              </p>
+            </div>
+          </div>
+          <div class="px-6 pb-6 pt-3 border-t border-light-outline-variant/60 flex items-center justify-between gap-2">
+            <span class="font-label text-label-md text-light-secondary">BS. CKI Quỳnh Trang</span>
+            <a href="/treatments/prp-prf.html" class="font-label text-label-md text-light-primary hover:text-light-secondary inline-flex items-center gap-1">
+              <span>Chi tiết</span>
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+            </a>
+          </div>
+        </article>
+      </div>
+
+      <!-- Medical Disclaimer -->
+      <div class="mt-6 rounded-lg bg-light-surface-container/80 border border-light-outline-variant p-4 flex items-start gap-3">
+        <span class="material-symbols-outlined text-title-md text-gold-text shrink-0 mt-0.5" aria-hidden="true">info</span>
+        <p class="font-body text-label-md text-light-on-surface">
+          <strong class="text-light-primary">Lưu ý y khoa:</strong> Hiệu quả thực tế phụ thuộc vào cơ địa và tình trạng da ban đầu của mỗi khách hàng. Toàn bộ hình ảnh được chia sẻ minh bạch khi có sự đồng ý của khách hàng tại WeDO Skin Clinic.
+        </p>
+      </div>
+    </section>
+
+    <!-- SECTION 05: Verified Patient Reviews -->
+    <section class="py-10 px-4 sm:px-6 lg:px-8 max-w-[1280px] mx-auto">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-6">
+        <div class="flex flex-col gap-1.5">
+          <span class="font-label text-label-md text-gold-text uppercase tracking-widest">CẢM NHẬN KHÁCH HÀNG</span>
+          <h2 class="font-display text-display-md-mobile md:text-display-md text-light-primary">Khách hàng nói gì sau liệu trình?</h2>
+        </div>
+        <div class="inline-flex items-center gap-2 px-4 py-2 rounded-full liquid-glass border border-light-outline-variant">
+          <span class="font-title text-title-md text-light-primary tabular-nums">4.9 / 5.0</span>
+          <span class="font-label text-label-md text-light-on-surface-variant">trên Google Reviews</span>
+        </div>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6 items-stretch">
+        <article class="liquid-glass rounded-xl border border-light-outline-variant p-6 sm:p-8 flex flex-col justify-between gap-5 h-full">
+          <p class="font-body text-body-lg text-light-on-surface italic text-pretty">
+            &#34;Mình làm liệu trình Botox kết hợp Skin Booster với bác sĩ Quỳnh Trang. Bác sĩ tư vấn cực kỳ kỹ, không hề chèo kéo thêm dịch vụ. Sau 2 tuần da căng mịn tự nhiên mà không ai nhận ra mình vừa can thiệp thẩm mỹ.&#34;
+          </p>
+          <div class="flex items-center justify-between gap-3 pt-3 border-t border-light-outline-variant/60">
+            <div>
+              <p class="font-title text-title-md text-light-primary">Chị Minh Thư</p>
+              <p class="font-label text-label-md text-light-on-surface-variant">Chi nhánh Quận 1 • Botox &amp; Skin Booster</p>
+            </div>
+            <span class="px-3 py-1 rounded-full bg-light-primary/10 text-light-primary font-label text-label-md">Đã xác thực</span>
+          </div>
+        </article>
+
+        <article class="liquid-glass rounded-xl border border-light-outline-variant p-6 sm:p-8 flex flex-col justify-between gap-5 h-full">
+          <p class="font-body text-body-lg text-light-on-surface italic text-pretty">
+            &#34;Điều mình yên tâm nhất ở WeDO là kiểm tra tem nhãn sản phẩm ngay tại chỗ và luôn có nhóm chăm sóc theo dõi hàng ngày sau khi tiêm meso trị sẹo. Da phục hồi rất êm và đều màu hơn hẳn.&#34;
+          </p>
+          <div class="flex items-center justify-between gap-3 pt-3 border-t border-light-outline-variant/60">
+            <div>
+              <p class="font-title text-title-md text-light-primary">Anh Hoàng Nam</p>
+              <p class="font-label text-label-md text-light-on-surface-variant">Chi nhánh Thảo Điền • Meso &amp; PRP</p>
+            </div>
+            <span class="px-3 py-1 rounded-full bg-light-primary/10 text-light-primary font-label text-label-md">Đã xác thực</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- SECTION 06: Quick Booking CTA -->
+    <section id="booking-results" class="py-12 px-4 sm:px-6 lg:px-8 max-w-[1280px] mx-auto">
+      <div class="rounded-xl bg-gradient-to-br from-light-primary via-light-secondary to-light-primary p-6 sm:p-10 lg:p-12 shadow-xl">
+        <div class="max-w-4xl mx-auto flex flex-col gap-6">
+          <div class="text-center flex flex-col gap-2">
+            <h2 class="font-display text-display-md-mobile md:text-display-md text-light-on-primary text-balance">
+              Đặt lịch thăm khám &amp; xem ca thực tế
+            </h2>
+            <p class="font-body text-body-lg text-light-on-primary max-w-xl mx-auto text-pretty">
+              Bác sĩ chuyên khoa Da liễu WeDO sẽ đánh giá trực tiếp tình trạng da và tư vấn phác đồ phù hợp nhất với bạn.
+            </p>
+          </div>
+
+          <form id="results-booking-form" onsubmit="submitResultsBooking(event)" class="liquid-glass-dark rounded-xl border border-light-surface/80 p-6 sm:p-8 text-light-on-surface flex flex-col gap-5">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+              <label class="flex flex-col gap-1.5">
+                <span class="font-label text-label-md text-light-on-surface">Nhu cầu quan tâm</span>
+                <select id="rbk-treatment" class="w-full rounded-sm bg-light-surface-container-low border border-light-outline-variant px-4 py-3 font-body text-body-md text-light-on-surface">
+                  <option value="Botox">Botox — Thư giãn cơ &amp; Thon gọn</option>
+                  <option value="Filler HA">Filler HA — Cân chỉnh đường nét</option>
+                  <option value="Skin Booster">Skin Booster — Cấp ẩm &amp; Căng bóng</option>
+                  <option value="Mesotherapy / BAP">Mesotherapy / BAP — Tái sinh da</option>
+                  <option value="Biostimulation">Biostimulation — Tăng sinh Collagen</option>
+                  <option value="PRP + PRF Premium">PRP + PRF — Trị sẹo &amp; Phục hồi</option>
+                </select>
+              </label>
+
+              <label class="flex flex-col gap-1.5">
+                <span class="font-label text-label-md text-light-on-surface">Chi nhánh phòng khám</span>
+                <select id="rbk-branch" class="w-full rounded-sm bg-light-surface-container-low border border-light-outline-variant px-4 py-3 font-body text-body-md text-light-on-surface">
+                  <option value="WeDO Quận 1 — 11 Trần Doãn Khanh">WeDO Quận 1 — 11 Trần Doãn Khanh</option>
+                  <option value="WeDO Thảo Điền — 17 Thái Thuận">WeDO Thảo Điền — 17 Thái Thuận</option>
+                </select>
+              </label>
+
+              <label class="flex flex-col gap-1.5">
+                <span class="font-label text-label-md text-light-on-surface">Bác sĩ ưu tiên</span>
+                <select id="rbk-doctor" class="w-full rounded-sm bg-light-surface-container-low border border-light-outline-variant px-4 py-3 font-body text-body-md text-light-on-surface">
+                  <option value="Bác sĩ WeDO sắp xếp phù hợp">Bác sĩ WeDO sắp xếp phù hợp</option>
+                  <option value="BS. CKI Quỳnh Trang">BS. CKI Quỳnh Trang</option>
+                  <option value="BS. CKI Thanh Minh (Dr. Mike)">BS. CKI Thanh Minh (Dr. Mike)</option>
+                  <option value="BS. CKII Anh Thư">BS. CKII Anh Thư</option>
+                  <option value="BS. CKI Huyền Trang">BS. CKI Huyền Trang</option>
+                </select>
+              </label>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+              <label class="flex flex-col gap-1.5">
+                <span class="font-label text-label-md text-light-on-surface">Họ và tên *</span>
+                <input type="text" id="rbk-name" required placeholder="Nguyễn Minh Anh" class="w-full rounded-sm bg-light-surface-container-low border border-light-outline-variant px-4 py-3 font-body text-body-md text-light-on-surface">
+              </label>
+
+              <label class="flex flex-col gap-1.5">
+                <span class="font-label text-label-md text-light-on-surface">Số điện thoại *</span>
+                <input type="tel" id="rbk-phone" required inputmode="numeric" placeholder="090x xxx xxx" class="w-full rounded-sm bg-light-surface-container-low border border-light-outline-variant px-4 py-3 font-body text-body-md text-light-on-surface">
+              </label>
+
+              <label class="flex flex-col gap-1.5">
+                <span class="font-label text-label-md text-light-on-surface">Ngày hẹn mong muốn</span>
+                <input type="date" id="rbk-date" value="2026-12-15" class="w-full rounded-sm bg-light-surface-container-low border border-light-outline-variant px-4 py-3 font-body text-body-md text-light-on-surface">
+              </label>
+            </div>
+
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pt-1">
+              <p class="font-label text-label-md text-light-on-surface">
+                Thông tin của bạn được bảo mật tuyệt đối theo quy định y khoa.
+              </p>
+              <button type="submit" class="inline-flex items-center justify-center gap-2 px-7 py-3 rounded-full bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-light-secondary transition-colors shrink-0">
+                <span>Xác nhận đặt lịch tư vấn</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+              </button>
+            </div>
+
+            <p id="rbk-success" role="status" class="hidden rounded-md bg-light-primary-container border border-light-outline-variant px-4 py-3 font-body text-body-md text-light-primary"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer (Synced with Landing Page) -->
+  <footer class="border-t border-light-outline-variant bg-light-surface-container-low/95 mt-12">
+    <div class="max-w-[1280px] mx-auto px-4 sm:px-6 lg:px-8 py-12 lg:py-16">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-10 lg:gap-8">
+        <div class="lg:col-span-4 flex flex-col gap-5">
+          <div class="flex items-start gap-4">
+            <img src="/assets/images/original-0bdfc4fc9aa71838.png" alt="WeDO by Dr.Meddi — Skin Clinic" class="h-20 w-auto object-contain shrink-0">
+            <p class="font-body text-body-md text-light-on-surface text-pretty">
+              Phòng khám da liễu chuyên sâu — kết hợp đa phương thức trong điều trị da để đạt kết quả chuẩn xác.
+            </p>
+          </div>
+
+          <div class="flex flex-wrap items-center gap-2">
+            <a href="/index.html#hero" aria-label="Website WeDO" class="w-9 h-9 rounded-full border border-light-outline-variant bg-light-surface text-light-primary flex items-center justify-center hover:bg-light-primary hover:text-light-on-primary transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">language</span>
+            </a>
+            <a  href="/results.html#contact-placeholder" target="_blank" rel="noopener noreferrer" aria-label="Facebook WeDO" class="w-9 h-9 rounded-full border border-light-outline-variant bg-light-surface text-light-primary flex items-center justify-center hover:bg-light-primary hover:text-light-on-primary transition-colors duration-state-change font-label text-label-md font-bold" data-placeholder="true" title="Liên kết chưa được xác minh — cần phòng khám xác nhận">f</a>
+            <a  href="/results.html#contact-placeholder" target="_blank" rel="noopener noreferrer" aria-label="Instagram WeDO" class="w-9 h-9 rounded-full border border-light-outline-variant bg-light-surface text-light-primary flex items-center justify-center hover:bg-light-primary hover:text-light-on-primary transition-colors duration-state-change" data-placeholder="true" title="Liên kết chưa được xác minh — cần phòng khám xác nhận">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">photo_camera</span>
+            </a>
+            <a  href="/results.html#contact-placeholder" target="_blank" rel="noopener noreferrer" aria-label="YouTube WeDO" class="w-9 h-9 rounded-full border border-light-outline-variant bg-light-surface text-light-primary flex items-center justify-center hover:bg-light-primary hover:text-light-on-primary transition-colors duration-state-change" data-placeholder="true" title="Liên kết chưa được xác minh — cần phòng khám xác nhận">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">play_arrow</span>
+            </a>
+            <a  href="/results.html#contact-placeholder" target="_blank" rel="noopener noreferrer" aria-label="TikTok WeDO" class="w-9 h-9 rounded-full border border-light-outline-variant bg-light-surface text-light-primary flex items-center justify-center hover:bg-light-primary hover:text-light-on-primary transition-colors duration-state-change" data-placeholder="true" title="Liên kết chưa được xác minh — cần phòng khám xác nhận">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">music_note</span>
+            </a>
+            <a  href="/results.html#contact-placeholder" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn WeDO" class="w-9 h-9 rounded-full border border-light-outline-variant bg-light-surface text-light-primary flex items-center justify-center hover:bg-light-primary hover:text-light-on-primary transition-colors duration-state-change font-label text-label-md font-bold" data-placeholder="true" title="Liên kết chưa được xác minh — cần phòng khám xác nhận">in</a>
+            <a  href="/results.html#contact-placeholder" target="_blank" rel="noopener noreferrer" aria-label="Zalo Official WeDO" class="w-9 h-9 rounded-full border border-light-outline-variant bg-light-surface text-light-primary flex items-center justify-center hover:bg-light-primary hover:text-light-on-primary transition-colors duration-state-change font-label text-label-sm font-bold" data-placeholder="true" title="Liên kết chưa được xác minh — cần phòng khám xác nhận">Zalo</a>
+            <a href="tel:+84898898875" aria-label="Gọi Hotline WeDO" class="w-9 h-9 rounded-full border border-light-outline-variant bg-light-surface text-light-primary flex items-center justify-center hover:bg-light-primary hover:text-light-on-primary transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">chat</span>
+            </a>
+          </div>
+
+          <div class="border-t border-light-outline-variant/80 pt-4 flex flex-col gap-3">
+            <p class="font-body text-body-md text-light-on-surface">© 2026 WEDO Skin Clinic. All Rights Reserved.</p>
+            <div class="inline-flex self-start items-center gap-1.5 px-3 py-1 rounded-sm bg-light-primary-container border border-light-outline-variant text-light-primary font-label text-label-md">
+              <span class="material-symbols-outlined text-title-md text-light-secondary" aria-hidden="true">verified_user</span>
+              <span class="font-semibold tracking-wide">DMCA</span>
+              <span class="text-light-on-surface">PROTECTED</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="lg:col-span-2 flex flex-col gap-3">
+          <h3 class="font-title text-title-md text-light-primary uppercase tracking-wider">KHÁM PHÁ</h3>
+          <nav aria-label="Khám phá" class="flex flex-col gap-2.5">
+            <a  href="/results.html#contact-placeholder" class="font-body text-body-md text-light-on-surface hover:text-light-secondary transition-colors" data-placeholder="true" title="Liên kết chưa được xác minh — cần phòng khám xác nhận">Khoa học</a>
+            <a href="/index.html#services" class="font-body text-body-md text-light-on-surface hover:text-light-secondary transition-colors">Dịch vụ</a>
+            <a href="/pricing.html" class="font-body text-body-md text-light-on-surface hover:text-light-secondary transition-colors">Bảng giá dịch vụ</a>
+            <a href="/index.html#locations" class="font-body text-body-md text-light-on-surface hover:text-light-secondary transition-colors">Phòng khám</a>
+            <a  href="/results.html#contact-placeholder" class="font-body text-body-md text-light-on-surface hover:text-light-secondary transition-colors" data-placeholder="true" title="Liên kết chưa được xác minh — cần phòng khám xác nhận">Bài viết</a>
+            <a  href="/results.html#contact-placeholder" class="font-body text-body-md text-light-on-surface hover:text-light-secondary transition-colors" data-placeholder="true" title="Liên kết chưa được xác minh — cần phòng khám xác nhận">Tuyển dụng</a>
+          </nav>
+        </div>
+
+        <div class="lg:col-span-2 flex flex-col gap-3">
+          <h3 class="font-title text-title-md text-light-primary uppercase tracking-wider">PHÁP LÝ</h3>
+          <nav aria-label="Pháp lý" class="flex flex-col gap-2.5">
+            <a  href="/results.html#contact-placeholder" class="font-body text-body-md text-light-on-surface hover:text-light-secondary transition-colors" data-placeholder="true" title="Liên kết chưa được xác minh — cần phòng khám xác nhận">Chính sách bảo mật</a>
+            <a  href="/results.html#contact-placeholder" class="font-body text-body-md text-light-on-surface hover:text-light-secondary transition-colors" data-placeholder="true" title="Liên kết chưa được xác minh — cần phòng khám xác nhận">Điều khoản dịch vụ</a>
+            <a  href="/results.html#contact-placeholder" class="font-body text-body-md text-light-on-surface hover:text-light-secondary transition-colors" data-placeholder="true" title="Liên kết chưa được xác minh — cần phòng khám xác nhận">Khả năng tiếp cận</a>
+            <a href="/results.html#booking-results" class="font-body text-body-md text-light-on-surface hover:text-light-secondary transition-colors">Liên hệ</a>
+            <a href="/index.html#hero" class="font-body text-body-md text-light-on-surface hover:text-light-secondary transition-colors">Sơ đồ trang web</a>
+          </nav>
+        </div>
+
+        <div class="lg:col-span-4 flex flex-col gap-4">
+          <h3 class="font-title text-title-md text-light-primary uppercase tracking-wider">LIÊN HỆ</h3>
+          <div class="flex flex-col gap-4">
+            <div class="flex items-start gap-3.5">
+              <span class="w-10 h-10 rounded-full border border-light-outline-variant bg-light-surface text-light-primary flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">call</span>
+              </span>
+              <div class="flex flex-col">
+                <span class="font-label text-label-md text-light-secondary uppercase tracking-wider">HOTLINE</span>
+                <a href="tel:+84898898875" class="font-body text-body-md text-light-on-surface font-medium hover:text-light-primary">
+                  (+84)-898898875 - (+84)-707196622
+                </a>
+              </div>
+            </div>
+
+            <div class="flex items-start gap-3.5">
+              <span class="w-10 h-10 rounded-full border border-light-outline-variant bg-light-surface text-light-primary flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">mail</span>
+              </span>
+              <div class="flex flex-col">
+                <span class="font-label text-label-md text-light-secondary uppercase tracking-wider">EMAIL</span>
+                <a href="mailto:admin@wedoskinclinic.com" class="font-body text-body-md text-light-on-surface font-medium hover:text-light-primary">
+                  admin@wedoskinclinic.com
+                </a>
+              </div>
+            </div>
+
+            <div class="flex items-start gap-3.5">
+              <span class="w-10 h-10 rounded-full border border-light-outline-variant bg-light-surface text-light-primary flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">schedule</span>
+              </span>
+              <div class="flex flex-col">
+                <span class="font-label text-label-md text-light-secondary uppercase tracking-wider">GIỜ LÀM VIỆC</span>
+                <span class="font-body text-body-md text-light-on-surface font-medium">
+                  9:00 AM - 8:30 PM (Thứ 2 - Chủ Nhật)
+                </span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Bottom Row: Legal Licenses Card + Interactive Map Card -->
+      <div class="mt-10 grid grid-cols-1 lg:grid-cols-12 gap-6 items-stretch">
+        <div class="lg:col-span-8 liquid-glass rounded-xl border border-light-outline-variant p-6 sm:p-8 grid grid-cols-1 md:grid-cols-2 gap-6">
+          <div class="flex flex-col gap-3">
+            <div class="flex items-start gap-2.5">
+              <span class="material-symbols-outlined text-title-lg text-light-secondary shrink-0 mt-0.5" aria-hidden="true">verified_user</span>
+              <div>
+                <h4 class="font-title text-title-md text-light-primary">Giấy phép hoạt động khám bệnh, chữa bệnh</h4>
+                <p class="font-label text-label-md text-light-on-surface-variant">Sở Y tế TP. Hồ Chí Minh</p>
+              </div>
+            </div>
+            <div class="pl-7 flex flex-col gap-2.5 font-body text-body-md text-light-on-surface">
+              <div>
+                <p class="font-medium">
+                  Chi nhánh 1 · <span class="text-light-secondary">Số 10764/HCM-GPHĐ</span>
+                </p>
+                <p class="text-label-md text-light-on-surface-variant">
+                  11 Trần Doãn Khanh, Phường Tân Định, TP.HCM (cũ: Quận 1)
+                </p>
+              </div>
+              <div>
+                <p class="font-medium">
+                  Chi nhánh 2 · <span class="text-light-secondary">Số 11726/HCM-GPHĐ</span>
+                </p>
+                <p class="text-label-md text-light-on-surface-variant">
+                  17 Thái Thuận, Phường Bình Trưng, TP.HCM (cũ: Phường An Phú, Quận 2)
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="flex flex-col gap-3">
+            <div class="flex items-start gap-2.5">
+              <span class="material-symbols-outlined text-title-lg text-light-secondary shrink-0 mt-0.5" aria-hidden="true">description</span>
+              <div>
+                <h4 class="font-title text-title-md text-light-primary">Giấy chứng nhận đăng ký kinh doanh</h4>
+                <p class="font-label text-label-md text-light-on-surface-variant">Sở Kế hoạch &amp; Đầu tư TP. Hồ Chí Minh</p>
+              </div>
+            </div>
+            <div class="pl-7 flex flex-col gap-1.5 font-body text-body-md text-light-on-surface">
+              <p class="font-medium text-light-primary">Công ty TNHH Trung Tâm Da Liễu Thẩm Mỹ Quốc Tế Wedo</p>
+              <p class="text-label-md text-light-on-surface-variant">
+                11 Trần Doãn Khanh, Phường Tân Định, Thành phố Hồ Chí Minh
+              </p>
+              <p class="font-label text-label-md text-light-secondary font-semibold pt-0.5">MST: 0318652279</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="lg:col-span-4 rounded-xl overflow-hidden border border-light-outline-variant bg-light-surface-container relative min-h-[210px] p-4 flex flex-col justify-between shadow-sm">
+          <svg class="absolute inset-0 w-full h-full opacity-45 pointer-events-none" viewBox="0 0 400 220" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <rect width="400" height="220" fill="#EAF5F1"></rect>
+            <path d="M0 55 L400 95 M0 145 L400 110 M85 0 L130 220 M240 0 L195 220 M330 0 L355 220" stroke="#FFFFFF" stroke-width="8"></path>
+            <path d="M40 20 L370 195" stroke="#D7F0E8" stroke-width="5"></path>
+            <circle cx="215" cy="112" r="26" fill="#D7F0E8" fill-opacity="0.7"></circle>
+          </svg>
+
+          <div class="relative z-10 flex items-start justify-between gap-2">
+            <div class="liquid-glass-strong rounded-lg border border-light-outline-variant px-3 py-2 shadow-sm">
+              <p class="font-label text-label-md font-semibold text-light-primary leading-tight">WEDO by DR.MEDDI</p>
+              <div class="flex items-center gap-1 mt-0.5">
+                <span class="font-label text-label-md font-semibold text-light-on-surface tabular-nums">4.9</span>
+                <span class="flex items-center text-champagne-gold" aria-hidden="true">
+                  <span class="material-symbols-outlined text-label-lg" style="font-variation-settings: &#39;FILL&#39; 1;">star</span>
+                  <span class="material-symbols-outlined text-label-lg" style="font-variation-settings: &#39;FILL&#39; 1;">star</span>
+                  <span class="material-symbols-outlined text-label-lg" style="font-variation-settings: &#39;FILL&#39; 1;">star</span>
+                  <span class="material-symbols-outlined text-label-lg" style="font-variation-settings: &#39;FILL&#39; 1;">star</span>
+                  <span class="material-symbols-outlined text-label-lg" style="font-variation-settings: &#39;FILL&#39; 1;">star</span>
+                </span>
+                <span class="font-label text-label-sm text-light-on-surface">(676)</span>
+              </div>
+            </div>
+
+            <div class="flex flex-col gap-1.5 items-end">
+              <a href="https://www.google.com/maps/search/?api=1&amp;query=11+Tran+Doan+Khanh+Tan+Dinh+Ho+Chi+Minh" target="_blank" rel="noopener noreferrer" class="px-3 py-1.5 rounded-full bg-light-surface border border-light-outline-variant shadow-sm font-label text-label-sm font-semibold text-light-primary hover:bg-light-primary hover:text-light-on-primary transition-colors">
+                GOOGLE MAPS
+              </a>
+              <a href="https://maps.apple.com/?q=11+Tran+Doan+Khanh+Tan+Dinh+Ho+Chi+Minh" target="_blank" rel="noopener noreferrer" class="px-3 py-1.5 rounded-full bg-light-surface border border-light-outline-variant shadow-sm font-label text-label-sm font-semibold text-light-primary hover:bg-light-primary hover:text-light-on-primary transition-colors">
+                APPLE MAPS
+              </a>
+            </div>
+          </div>
+
+          <div class="relative z-10 flex flex-col items-center justify-center my-1 pointer-events-none">
+            <span class="material-symbols-outlined text-display-md-mobile text-light-error drop-shadow" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">location_on</span>
+            <span class="px-2.5 py-0.5 rounded-full bg-light-surface/95 border border-light-outline-variant font-label text-label-sm text-light-primary shadow-sm">
+              Wedo Skin Clinic By Dr. Meddi
+            </span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Mobile Sticky Booking Bar -->
+  <div class="md:hidden fixed bottom-3 left-3 right-3 z-40 liquid-glass-strong rounded-full border border-light-outline-variant p-2 flex items-center justify-between gap-2 shadow-lg">
+    <a href="tel:+84898898875" class="flex-1 inline-flex items-center justify-center gap-1.5 py-2.5 rounded-full text-light-on-surface font-label text-label-md hover:bg-light-primary-container/50">
+      <span class="material-symbols-outlined text-title-md" aria-hidden="true">call</span>
+      <span>Gọi ngay</span>
+    </a>
+    <a  href="/results.html#contact-placeholder" target="_blank" rel="noopener noreferrer" class="flex-1 inline-flex items-center justify-center gap-1.5 py-2.5 rounded-full text-light-on-surface font-label text-label-md hover:bg-light-primary-container/50" data-placeholder="true" title="Liên kết chưa được xác minh — cần phòng khám xác nhận">
+      <span class="material-symbols-outlined text-title-md" aria-hidden="true">chat</span>
+      <span>Zalo</span>
+    </a>
+    <a href="/results.html#booking-results" class="flex-[1.4] inline-flex items-center justify-center gap-1.5 py-2.5 px-4 rounded-full bg-light-primary text-light-on-primary font-label text-label-md shadow-sm">
+      <span class="material-symbols-outlined text-title-md" aria-hidden="true">calendar_month</span>
+      <span>Đặt lịch</span>
+    </a>
+  </div>
+
+  <script data-stitch-original-script="f5059c24e357c78f===../../images/doctor_1.jpg|||3ed3b1598aa25ec7===../../images/ba_case_before.jpg|||3efa10885c0480a6===../../images/ba_case_after.jpg|||81cbe9390bde3f52===../../images/doctor_3.jpg|||3ed3b1598aa25ec7===../../images/ba_case_before.jpg|||3efa10885c0480a6===../../images/ba_case_after.jpg|||b9ad5eabcdf22e8b===../../images/doctor_2.jpg|||3ed3b1598aa25ec7===../../images/ba_case_before.jpg|||3efa10885c0480a6===../../images/ba_case_after.jpg">
+    var featuredCases = {
+      case1: {
+        badge: 'Botox + Skin Booster',
+        timeline: 'Kết quả sau 14 ngày',
+        title: 'Làm dịu nếp nhăn động & Căng mịn bề mặt da',
+        summary: 'Khách hàng nữ 34 tuổi gặp tình trạng nếp nhăn vùng trán, đuôi mắt khi biểu cảm kèm nền da khô thiếu ẩm. Sau 1 buổi kết hợp Botox vi điểm và cấp ẩm trung bì, vùng trán thư thái tự nhiên mà vẫn giữ trọn biểu cảm.',
+        protocol: '1 buổi Botox + HA vi điểm',
+        recovery: 'Không cần nghỉ dưỡng',
+        docImg: 'https://lh3.googleusercontent.com/aida/ALJJyrCBQZNs1heDhbCRbk-9ZgDa0KtdJ_ihB6RfCuxoCf5QaBwKN7-fHKAm4KAgybN7LlerYUAtRru0_f_y-EXzkrmhP1iGw2kbLMNpouC_wJA-IFWLpZ-2txCvl3MKaNFuvUjBpLwzSqY0-CVC7wgSrjLCdfb5YuP8ZJAhpVN1hLW4TpqLab0iDaJT4luGzP6n1pfxwJxTdbEc8LtuHjBYacClJq2fyr51wYbxwkIlO11beWs',
+        docName: 'BS. CKI Quỳnh Trang',
+        beforeImg: '/assets/images/9.jpg',
+        afterImg: '/assets/images/10.jpg'
+      },
+      case2: {
+        badge: 'Skin Booster + Meso BAP',
+        timeline: 'Kết quả sau 3 tuần',
+        title: 'Phục hồi hàng rào ẩm & Thu nhỏ lỗ chân lông',
+        summary: 'Làn da xỉn màu, thiếu sức sống và xuất hiện nếp nhăn li ti vùng gò má được cấp ẩm đa tầng bằng HA tinh khiết kết hợp kỹ thuật BAP 5 điểm, giúp bề mặt da căng bóng và đều màu hơn rõ rệt.',
+        protocol: '2 buổi Skin Booster BAP',
+        recovery: '24 giờ nhẹ nhàng',
+        docImg: 'https://lh3.googleusercontent.com/aida/ALJJyrBb8PYckMyg5z09k6rh0RO6gofXjwgBTnAt8YA0EdO6klpzwQTjp9yfZAwZK3oT8kxZWTvv6BH36tarlsrUCDD6n7HzdSi3o9wHXazX_vyNNffVxe9gBsq3hRAqw_hN-x9FT1ESryLbPRq5edMkDb1rpzRYfZ8UqFampgOmG18NSW15oTnu-l44bjm7qLa79QDtdGS6ZRucvmR6kiLxfGk6dHUOYxny48-xmTA1TKmXzAsV',
+        docName: 'BS. CKII Anh Thư',
+        beforeImg: '/assets/images/9.jpg',
+        afterImg: '/assets/images/10.jpg'
+      },
+      case3: {
+        badge: 'PRP + PRF & Meso Sẹo',
+        timeline: 'Kết quả sau 3 buổi',
+        title: 'Làm đầy sẹo mụn & Tái tạo cấu trúc nền da',
+        summary: 'Khách hàng nam 29 tuổi có sẹo rỗ vùng má hai bên. Phác đồ phối hợp tiêm meso tái tạo và yếu tố tăng trưởng tự thân PRP + PRF giúp đáy sẹo đầy lên tự nhiên, bề mặt da mịn màng và khỏe hơn.',
+        protocol: '3 buổi PRP + PRF & Meso',
+        recovery: '24 – 48 giờ nhẹ',
+        docImg: 'https://lh3.googleusercontent.com/aida/ALJJyrAnHKdVZ9_Hdfz4XDty1qz5_bzCzko9ZjJE3DpWzMEMkKvfuF0977IAby-iaKdn_nlGQKL0LGfjIpg2zTDL3ZPnyrZbR4JKVs_Lf5XzzVPTJf4_erY3SrTx6Xl8SEWBzzG5Pg2bBeItrkrRhWqZFMcnJiIzDQWMLBKpLeEnwHRwoMimiThYliYZyDR_rkte7ba-dVlXLeIyJGr5uwxoHnz_5AxieR3rAOc0vIsmhSbWBWs9',
+        docName: 'BS. CKI Thanh Minh (Dr. Mike)',
+        beforeImg: '/assets/images/9.jpg',
+        afterImg: '/assets/images/10.jpg'
+      }
+    };
+
+    function selectFeaturedCase(key) {
+      var data = featuredCases[key];
+      if (!data) return;
+
+      document.getElementById('feat-badge').textContent = data.badge;
+      document.getElementById('feat-timeline').textContent = data.timeline;
+      document.getElementById('feat-title').textContent = data.title;
+      document.getElementById('feat-summary').textContent = data.summary;
+      document.getElementById('feat-protocol').textContent = data.protocol;
+      document.getElementById('feat-recovery').textContent = data.recovery;
+      document.getElementById('feat-doc-img').src = data.docImg;
+      document.getElementById('feat-doc-name').textContent = data.docName;
+      document.getElementById('feat-before-img').src = data.beforeImg;
+      document.getElementById('feat-after-img').src = data.afterImg;
+
+      var tabs = document.querySelectorAll('.feat-tab');
+      for (var i = 0; i < tabs.length; i++) {
+        var isMatch = tabs[i].getAttribute('data-featured') === key;
+        tabs[i].setAttribute('aria-selected', isMatch ? 'true' : 'false');
+        tabs[i].className = isMatch
+          ? 'feat-tab px-4 py-2 rounded-full bg-light-primary text-light-on-primary font-label text-label-md transition-colors'
+          : 'feat-tab px-4 py-2 rounded-full liquid-glass border border-light-outline-variant text-light-on-surface font-label text-label-md hover:bg-light-primary-container/60 transition-colors';
+      }
+    }
+
+    function updateFeatSlider(val) {
+      document.getElementById('feat-before-layer').style.clipPath = 'inset(0 ' + (100 - val) + '% 0 0)';
+      document.getElementById('feat-divider').style.left = val + '%';
+    }
+
+    function filterCases(cat, btn) {
+      var cards = document.querySelectorAll('.case-card');
+      for (var i = 0; i < cards.length; i++) {
+        if (cat === 'all' || cards[i].getAttribute('data-category') === cat) {
+          cards[i].classList.remove('hidden');
+        } else {
+          cards[i].classList.add('hidden');
+        }
+      }
+
+      var filters = document.querySelectorAll('.case-filter');
+      for (var j = 0; j < filters.length; j++) {
+        var isMatch = filters[j] === btn;
+        filters[j].className = isMatch
+          ? 'case-filter px-4 py-2 rounded-full bg-light-primary text-light-on-primary font-label text-label-md shrink-0 transition-colors'
+          : 'case-filter px-4 py-2 rounded-full liquid-glass border border-light-outline-variant text-light-on-surface font-label text-label-md hover:bg-light-primary-container/60 shrink-0 transition-colors';
+      }
+    }
+
+    function toggleMobileMenu() {
+      var menu = document.getElementById('mobile-menu');
+      var btn = document.getElementById('mobile-menu-btn');
+      var isHidden = menu.classList.contains('hidden');
+      if (isHidden) {
+        menu.classList.remove('hidden');
+        btn.setAttribute('aria-expanded', 'true');
+      } else {
+        menu.classList.add('hidden');
+        btn.setAttribute('aria-expanded', 'false');
+      }
+    }
+
+    function submitResultsBooking(e) {
+      e.preventDefault();
+      var name = document.getElementById('rbk-name').value.trim();
+      var phone = document.getElementById('rbk-phone').value.trim();
+      var tx = document.getElementById('rbk-treatment').value;
+      var branch = document.getElementById('rbk-branch').value;
+      var date = document.getElementById('rbk-date').value;
+      var msg = document.getElementById('rbk-success');
+      if (!name || !phone) return;
+      msg.textContent = 'Cảm ơn ' + name + ' (' + phone + '). Yêu cầu tư vấn ' + tx + ' tại ' + branch + ' ngày ' + date + ' đã được ghi nhận.';
+      msg.classList.remove('hidden');
+    }
+  </script>
+
+
+<script src="/assets/js/navigation.js"></script>
+<script src="/assets/js/booking.js"></script>
+</body></html>
