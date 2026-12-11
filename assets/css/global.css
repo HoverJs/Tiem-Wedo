@@ -2,6 +2,7 @@ html { scroll-behavior: smooth; scroll-padding-top: 125px; }
 [id] { scroll-margin-top: 125px; }
 img { max-width: 100%; }
 input, select, textarea { min-width: 0; max-width: 100%; }
+#services-slider article a[href^="/treatments/"] { border-radius: 2rem 0 2rem 0; }
 [aria-current="page"], [aria-current="location"] { font-weight: 700; text-decoration: underline; text-underline-offset: 6px; }
 .demo-notice { font: 500 13px/1.6 'Be Vietnam Pro', sans-serif; color: #174c40; background: #eaf5f1; border: 1px solid #bdd8ce; border-radius: 12px; padding: 12px 16px; }
 .booking-error { color: #a72b32; font-size: 14px; }
